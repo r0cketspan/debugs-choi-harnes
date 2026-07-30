@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/debugs--choi--harnes-🚦-black.svg" alt="debugs-choi-harnes">
+  <img src="banner.svg" alt="debugs-choi-harnes" width="880">
 </p>
 
 <p align="center">
@@ -45,10 +45,43 @@ Phase 6  E2E 통합테스트 설계                                integration_t
 
 ## 설치
 
-```shell
+> Claude Code 안에서 **슬래시 커맨드**로 진행합니다. 아래 두 단계를 순서대로 입력하세요.
+
+**1단계 — 마켓플레이스 추가** (이 플러그인이 어디 있는지 Claude Code에 알려주는 단계)
+
+Claude Code 입력창에 그대로 칩니다:
+
+```
 /plugin marketplace add LegSmith/debugs-choi-harnes
+```
+
+- `LegSmith/debugs-choi-harnes` = 이 플러그인의 GitHub 저장소 주소(`계정/저장소`)입니다.
+- 이걸 치면 저장소 루트의 `marketplace.json`을 읽어 **`debugs-choi-harnes-marketplace`** 라는 마켓이 등록됩니다.
+- ✅ "Added marketplace ..." 같은 메시지가 뜨면 성공.
+
+**2단계 — 플러그인 설치** (등록한 마켓에서 실제 플러그인을 내려받는 단계)
+
+```
 /plugin install debugs-choi-harnes@debugs-choi-harnes-marketplace
 ```
+
+- 형식은 **`설치할-플러그인@마켓이름`** 입니다.
+- 앞 `debugs-choi-harnes` = 플러그인 이름, 뒤 `debugs-choi-harnes-marketplace` = 1단계에서 등록된 마켓 이름.
+- ✅ 설치되면 `/new`, `/feature` 커맨드와 `build-project` 스킬을 바로 쓸 수 있습니다.
+
+**설치 확인 / 문제 해결**
+
+```
+/plugin
+```
+목록에서 `debugs-choi-harnes`가 **enabled**로 보이면 정상입니다. 안 보이거나 오래된 버전이면:
+
+```
+/plugin marketplace update debugs-choi-harnes-marketplace   # 최신 내용 다시 받기
+```
+
+- 설치가 안 되면: 저장소가 **public**인지, 주소가 정확히 `LegSmith/debugs-choi-harnes`인지 확인하세요.
+- 이름이 헷갈릴 때: **플러그인 이름 ≠ 마켓 이름**입니다. 설치는 항상 `debugs-choi-harnes@debugs-choi-harnes-marketplace`.
 
 ## 사용법
 

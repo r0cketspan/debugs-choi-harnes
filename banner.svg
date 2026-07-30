@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1a"/>
+      <stop offset="1" stop-color="#131a2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.2" r="0.8">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="440" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="440" rx="24" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="437" rx="23" fill="none" stroke="#2a3350" stroke-width="1"/>
+
+  <!-- title -->
+  <text x="80" y="150" font-size="76" font-weight="800" fill="url(#accent)" filter="url(#soft)">debugs-choi-harnes</text>
+  <text x="84" y="200" font-size="27" font-weight="500" fill="#c7d2e6">스펙 주도 개발 하네스 · Spec-Driven Build Harness for Claude Code</text>
+  <text x="84" y="238" font-size="19" fill="#7c88a6">"OOO 만들어줘" 한 문장을 요구사항 확정부터 통합테스트 설계까지 · 사람 승인 게이트로.</text>
+
+  <!-- pipeline strip -->
+  <g transform="translate(84,300)">
+    <!-- connector line -->
+    <line x1="30" y1="34" x2="1010" y2="34" stroke="#2a3350" stroke-width="3"/>
+
+    <!-- phase nodes: 6 pills -->
+    <g font-size="15" font-weight="600" text-anchor="middle">
+      <g transform="translate(30,34)">
+        <circle r="26" fill="#0f1626" stroke="#38bdf8" stroke-width="2.5"/>
+        <text y="6" fill="#e6edf7">요구</text>
+      </g>
+      <g transform="translate(226,34)">
+        <circle r="26" fill="#0f1626" stroke="#6ea8fe" stroke-width="2.5"/>
+        <text y="6" fill="#e6edf7">설계</text>
+      </g>
+      <g transform="translate(422,34)">
+        <circle r="26" fill="#0f1626" stroke="#818cf8" stroke-width="2.5"/>
+        <text y="6" fill="#e6edf7">분해</text>
+      </g>
+      <g transform="translate(618,34)">
+        <circle r="26" fill="#0f1626" stroke="#a78bfa" stroke-width="2.5"/>
+        <text y="6" fill="#e6edf7">스펙</text>
+      </g>
+      <g transform="translate(814,34)">
+        <circle r="26" fill="#0f1626" stroke="#c084fc" stroke-width="2.5"/>
+        <text y="6" fill="#e6edf7">구현</text>
+      </g>
+      <g transform="translate(1010,34)">
+        <circle r="26" fill="#0f1626" stroke="#e879f9" stroke-width="2.5"/>
+        <text y="6" fill="#e6edf7">E2E</text>
+      </g>
+    </g>
+
+    <!-- gate locks between/at nodes -->
+    <g font-size="12" font-weight="700" text-anchor="middle">
+      <g transform="translate(30,-6)"><rect x="-16" y="-14" width="32" height="20" rx="6" fill="#f43f5e"/><text y="1" fill="#fff">G1</text></g>
+      <g transform="translate(226,-6)"><rect x="-16" y="-14" width="32" height="20" rx="6" fill="#f43f5e"/><text y="1" fill="#fff">G3</text></g>
+      <g transform="translate(422,-6)"><rect x="-16" y="-14" width="32" height="20" rx="6" fill="#f43f5e"/><text y="1" fill="#fff">G4</text></g>
+      <g transform="translate(814,-6)"><rect x="-16" y="-14" width="32" height="20" rx="6" fill="#f43f5e"/><text y="1" fill="#fff">G5</text></g>
+    </g>
+  </g>
+
+  <!-- tags top-right -->
+  <g font-size="14" font-weight="600" text-anchor="middle">
+    <g transform="translate(1010,70)"><rect x="-90" y="-20" width="180" height="34" rx="17" fill="#0f1626" stroke="#38bdf8" stroke-width="1.5"/><text y="4" fill="#8fd7ff">9 PHASES · 5 GATES</text></g>
+    <g transform="translate(1010,116)"><rect x="-70" y="-18" width="140" height="30" rx="15" fill="#0f1626" stroke="#c084fc" stroke-width="1.5"/><text y="3" fill="#d9b8ff">Claude Code Plugin</text></g>
+  </g>
+</svg>
