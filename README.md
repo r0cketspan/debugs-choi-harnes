@@ -2,13 +2,7 @@
   <img src="banner.svg" alt="debugs-choi-harnes" width="880">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Version-0.1.0-brightgreen.svg" alt="Version">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-  <img src="https://img.shields.io/badge/Claude_Code-Plugin-purple.svg" alt="Claude Code Plugin">
-  <img src="https://img.shields.io/badge/Pipeline-9_Phases-orange.svg" alt="9 Phases">
-  <img src="https://img.shields.io/badge/Gates-5_Human_Approvals-red.svg" alt="5 Gates">
-</p>
+<p align="center"><img src="https://img.shields.io/badge/Version-0.1.0-brightgreen.svg" alt="Version">&nbsp;<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>&nbsp;<img src="https://img.shields.io/badge/Claude_Code-Plugin-purple.svg" alt="Claude Code Plugin">&nbsp;<img src="https://img.shields.io/badge/Pipeline-9_Phases-orange.svg" alt="9 Phases">&nbsp;<img src="https://img.shields.io/badge/Gates-5_Human_Approvals-red.svg" alt="5 Gates"></p>
 
 # debugs-choi-harnes — 스펙 주도 개발 하네스
 
