@@ -1,0 +1,20 @@
+{
+  "name": "debugs-y",
+  "description": "debugs-y 하네스 — 내 작업 규칙(요구사항 재확인 → 구현계획 → 구현 → 검증 → 테스트코드 → HITL)을 승인 게이트 파이프라인으로 강제하는 Claude Code 플러그인.",
+  "version": "0.1.0",
+  "author": {
+    "name": "choi.debugs.y",
+    "url": "https://github.com/LegSmith"
+  },
+  "homepage": "https://github.com/LegSmith/debugs-y",
+  "repository": "https://github.com/LegSmith/debugs-y",
+  "license": "MIT",
+  "keywords": [
+    "harness",
+    "claude-code",
+    "claude-code-plugin",
+    "approval-gate",
+    "workflow",
+    "pipeline"
+  ]
+}
