@@ -3,7 +3,7 @@
   "description": "스펙 주도 개발 하네스 배포용 마켓플레이스 — 새 프로젝트 생성/기능 추가를 요구사항→아키텍처→작업분해→작업별 스펙/테스트→구현→E2E까지 승인 게이트 파이프라인으로 진행하는 플러그인을 제공한다.",
   "owner": {
     "name": "choi.debugs.y",
-    "url": "https://github.com/LegSmith"
+    "url": "https://github.com/r0cketspan"
   },
   "plugins": [
     {

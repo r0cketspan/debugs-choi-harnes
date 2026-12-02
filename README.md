@@ -46,10 +46,10 @@ Phase 6  E2E 통합테스트 설계                                integration_t
 Claude Code 입력창에 그대로 칩니다:
 
 ```
-/plugin marketplace add LegSmith/debugs-choi-harnes
+/plugin marketplace add r0cketspan/debugs-choi-harnes
 ```
 
-- `LegSmith/debugs-choi-harnes` = 이 플러그인의 GitHub 저장소 주소(`계정/저장소`)입니다.
+- `r0cketspan/debugs-choi-harnes` = 이 플러그인의 GitHub 저장소 주소(`계정/저장소`)입니다.
 - 이걸 치면 저장소 루트의 `marketplace.json`을 읽어 **`debugs-choi-harnes-marketplace`** 라는 마켓이 등록됩니다.
 - ✅ "Added marketplace ..." 같은 메시지가 뜨면 성공.
 
@@ -74,7 +74,7 @@ Claude Code 입력창에 그대로 칩니다:
 /plugin marketplace update debugs-choi-harnes-marketplace   # 최신 내용 다시 받기
 ```
 
-- 설치가 안 되면: 저장소가 **public**인지, 주소가 정확히 `LegSmith/debugs-choi-harnes`인지 확인하세요.
+- 설치가 안 되면: 저장소가 **public**인지, 주소가 정확히 `r0cketspan/debugs-choi-harnes`인지 확인하세요.
 - 이름이 헷갈릴 때: **플러그인 이름 ≠ 마켓 이름**입니다. 설치는 항상 `debugs-choi-harnes@debugs-choi-harnes-marketplace`.
 
 ## 사용법

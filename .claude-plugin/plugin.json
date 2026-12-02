@@ -4,10 +4,10 @@
   "version": "0.1.0",
   "author": {
     "name": "choi.debugs.y",
-    "url": "https://github.com/LegSmith"
+    "url": "https://github.com/r0cketspan"
   },
-  "homepage": "https://github.com/LegSmith/debugs-choi-harnes",
-  "repository": "https://github.com/LegSmith/debugs-choi-harnes",
+  "homepage": "https://github.com/r0cketspan/debugs-choi-harnes",
+  "repository": "https://github.com/r0cketspan/debugs-choi-harnes",
   "license": "MIT",
   "keywords": [
     "harness",
